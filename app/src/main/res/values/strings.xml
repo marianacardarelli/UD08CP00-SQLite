@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">UD08CP00-SQLite</string>
+    <string name="portada">Portada del libro</string>
+    <string name="detalle_anio">Año: %1$d</string>
+    <string name="buscar">Buscar</string>
+    <string name="no_existe_libro">No existe ese libro</string>
+    <string name="detalle_autor">Autor: %1$s</string>
+    <string name="accion_editar">Editar</string>
+    <string name="accion_eliminar">Eliminar</string>
+    <string name="eliminar_libro">Eliminar %1$s</string>
+    <string name="confirmar_eliminar_libro">¿Estás seguro de que quieres eliminar %1$s?</string>
+    <string name="libro_eliminado">Eliminado %1$s</string>
+    <string name="cerrar">Cerrar</string>
+    <string name="aceptar">Aceptar</string>
+    <string name="cambiar">Cambiar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="titulo_vacio">El título no puede estar vacío</string>
+</resources>
